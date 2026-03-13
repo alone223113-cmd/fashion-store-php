@@ -1,0 +1,28 @@
+# ==========================================
+# .gitignore — Fashion Store PHP Project
+# ==========================================
+
+# Thư mục upload ảnh sản phẩm (không push lên GitHub)
+/uploads/
+
+# File công cụ nhạy cảm (xóa sau khi dùng)
+tools/reset_password.php
+
+# File cấu hình chứa thông tin nhạy cảm
+# config/config.php
+# config/database.php
+
+# XAMPP / môi trường local
+*.log
+.htaccess.local
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+.DS_Store
+
+# Node modules (nếu có)
+node_modules/
